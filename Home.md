@@ -27,5 +27,6 @@ https://github.com/JacksonTian/fks
 
 ## Project
 https://gitter.im/FreeCodeCamp/chinese
-
+1.HTML+CSS
+img元素不能用元素选择器吗？
 
