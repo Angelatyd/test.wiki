@@ -25,5 +25,7 @@ https://github.com/JacksonTian/fks
 * 代码构建 (前端构建工具grunt, gulp, webpack, rollup)
 * 模块管理 (amd cmd es6 module)
 
+## Project
+https://gitter.im/FreeCodeCamp/chinese
 
 
