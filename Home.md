@@ -1,6 +1,8 @@
-### **Notes for Learning Web Development**
+## **Notes for Learning Web Development**
 
 ## Learning Path
+
+https://github.com/JacksonTian/fks
 
 * HTML+CSS （慕课网, codecademy）
 * JavaScript (慕课网, 《JavaScript语言精粹》理解变量作用域，变量传递方式，函数定义环境与执行环境，闭包，函数的4种调用及‘this’指向)
